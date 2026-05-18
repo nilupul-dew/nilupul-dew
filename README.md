@@ -13,7 +13,7 @@
 
 ---
 
-<img align="right" width="180" src="https://media.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif"/>
+<img align="right" width="180" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
 
 ### 🌿 `whoami`
 
@@ -83,9 +83,8 @@ const dewmini = {
 
 ### 🌱 Right Now
 
-- 🔬 &nbsp;Final year research — building **SkillSwap**, a peer-to-peer skill exchange platform with a novel **Reciprocal Matching Algorithm** and ML-powered knowledge tracking (React + FastAPI + MongoDB)
-- 📖 &nbsp;Getting into **system design**, **clean architecture** and **ML model development**
-- 🔒 &nbsp;Security-conscious dev — XSS, CSRF, session handling, all handled
+- 🔬 &nbsp;Final year research — **SkillSwap** (React + FastAPI + MongoDB + ML)
+- 📖 &nbsp;Exploring **system design** and **clean architecture**
 - 🤝 &nbsp;Open to **collaborations** and **interesting problems**
 
 ---
