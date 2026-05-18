@@ -13,7 +13,7 @@
 
 ---
 
-<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="180" src="https://media.giphy.com/media/zhYSVCirREeIZtONCI/giphy.gif"/>
 
 ### 🌿 `whoami`
 
@@ -65,10 +65,9 @@ const dewmini = {
 
 <div align="center">
 
-<a href="https://github.com/nilupul-dew">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=nilupul-dew&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&icon_color=95d5b2&text_color=b7e4c7&count_private=true&include_all_commits=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilupul-dew&layout=compact&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&text_color=b7e4c7&langs_count=8" />
-</a>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=nilupul-dew&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&icon_color=95d5b2&text_color=b7e4c7&count_private=true&include_all_commits=true&cache_seconds=1800" />
+&nbsp;
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilupul-dew&layout=compact&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&text_color=b7e4c7&langs_count=8&cache_seconds=1800" />
 
 <br/>
 
