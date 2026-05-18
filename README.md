@@ -13,9 +13,9 @@
 
 ---
 
-<img align="right" width="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHJmMXFpejRmd2FydTlmNjR6ZGRsMGdhOG1nZnZ5aHpkaGZ3YmVjMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5NE2L7vdWZ9V39Sjq8/giphy.gif"/>
-
 ### 🌿 `whoami`
+
+<img align="right" width="180" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHJmMXFpejRmd2FydTlmNjR6ZGRsMGdhOG1nZnZ5aHpkaGZ3YmVjMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5NE2L7vdWZ9V39Sjq8/giphy.gif"/>
 
 ```javascript
 const dewmini = {
