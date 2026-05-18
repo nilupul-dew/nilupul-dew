@@ -60,8 +60,7 @@ const dewmini = {
 ![Figma](https://img.shields.io/badge/Figma-1a1a2e?style=flat-square&logo=figma&logoColor=b7e4c7)
 ![VS Code](https://img.shields.io/badge/VS_Code-1a1a2e?style=flat-square&logo=visualstudiocode&logoColor=b7e4c7)
 ![GitHub](https://img.shields.io/badge/GitHub-1a1a2e?style=flat-square&logo=github&logoColor=b7e4c7)
-![Android Studio](https://img.shields.io/badge/Android_Studio-1a1a2e?style=flat-square&logo=androidstudio&logoColor=b7e4c7)
- 
+
 </div>
 ---
  
