@@ -37,8 +37,6 @@ const dewmini = {
 
 <div align="center">
 
-**Comfortable with**
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=74C69D)
 ![PHP](https://img.shields.io/badge/PHP-0d1117?style=flat-square&logo=php&logoColor=74C69D)
 ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=74C69D)
@@ -46,9 +44,6 @@ const dewmini = {
 ![C](https://img.shields.io/badge/C-0d1117?style=flat-square&logo=c&logoColor=74C69D)
 ![HTML](https://img.shields.io/badge/HTML-0d1117?style=flat-square&logo=html5&logoColor=74C69D)
 ![CSS](https://img.shields.io/badge/CSS-0d1117?style=flat-square&logo=css3&logoColor=74C69D)
-
-**Currently picking up**
-
 ![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=95d5b2)
 ![Next.js](https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=95d5b2)
 ![NestJS](https://img.shields.io/badge/NestJS-0d1117?style=flat-square&logo=nestjs&logoColor=95d5b2)
@@ -58,13 +53,9 @@ const dewmini = {
 ![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=flat-square&logo=flutter&logoColor=95d5b2)
 ![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=flat-square&logo=firebase&logoColor=95d5b2)
 ![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=95d5b2)
-
-**Tools**
-
 ![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=b7e4c7)
 ![Figma](https://img.shields.io/badge/Figma-0d1117?style=flat-square&logo=figma&logoColor=b7e4c7)
 ![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=b7e4c7)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=b7e4c7)
 
 </div>
 
@@ -74,10 +65,18 @@ const dewmini = {
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=nilupul-dew&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&icon_color=95d5b2&text_color=b7e4c7&count_private=true"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilupul-dew&layout=compact&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&text_color=b7e4c7"/>
+<a href="https://github.com/nilupul-dew">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=nilupul-dew&show_icons=true&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&icon_color=95d5b2&text_color=b7e4c7&count_private=true&include_all_commits=true" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nilupul-dew&layout=compact&theme=merko&hide_border=true&bg_color=0d1117&title_color=74C69D&text_color=b7e4c7&langs_count=8" />
+</a>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nilupul-dew&theme=github-compact&bg_color=0d1117&color=74C69D&line=2d6a4f&point=95d5b2&area=true&hide_border=true" />
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=nilupul-dew&theme=merko&hide_border=true&background=0d1117&stroke=2d6a4f&ring=74C69D&fire=95d5b2&currStreakLabel=74C69D&sideLabels=b7e4c7&dates=b7e4c7" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nilupul-dew&bg_color=0d1117&color=74C69D&line=2d6a4f&point=95d5b2&area_color=2d6a4f&area=true&hide_border=true&custom_title=Contribution%20Graph" />
 
 </div>
 
@@ -85,8 +84,8 @@ const dewmini = {
 
 ### 🌱 Right Now
 
-- 🔨 &nbsp;Migrating a live PHP system → **Next.js + NestJS + PostgreSQL**
-- 📖 &nbsp;Getting into **system design** and **clean architecture**
+- 🔬 &nbsp;Final year research — building **SkillSwap**, a peer-to-peer skill exchange platform with a novel **Reciprocal Matching Algorithm** and ML-powered knowledge tracking (React + FastAPI + MongoDB)
+- 📖 &nbsp;Getting into **system design**, **clean architecture** and **ML model development**
 - 🔒 &nbsp;Security-conscious dev — XSS, CSRF, session handling, all handled
 - 🤝 &nbsp;Open to **collaborations** and **interesting problems**
 
